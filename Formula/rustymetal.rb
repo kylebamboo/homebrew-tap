@@ -1,8 +1,8 @@
 class Rustymetal < Formula
   desc "Zero-dependency Apple Silicon Metal LLM engine in pure Rust"
   homepage "https://rustymetal.org"
-  url "https://github.com/kylebamboo/rustymetal/releases/download/v0.5.3/rustymetal-0.5.3-darwin-arm64.tar.gz"
-  sha256 "84d80d3518fd5b7643f10d6b3f434b1ce9c517a4ac3a481a91d30289528d03be"
+  url "https://github.com/kylebamboo/rustymetal/releases/download/v0.5.5/rustymetal-0.5.5-darwin-arm64.tar.gz"
+  sha256 "bea4aab777df1218206c3276aad1aa79afccf8125842e75133c948cd19d6cf3c"
   license "MIT"
 
   head do
